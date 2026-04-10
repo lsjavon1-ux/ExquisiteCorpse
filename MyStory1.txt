@@ -1,1 +1,0 @@
-This is a second version of Exquisite Corpse on how to learn how to use git.
